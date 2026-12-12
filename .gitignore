@@ -1,0 +1,10 @@
+﻿# Downloaded Vosk speech recognition model
+models/vosk-model-en-in-0.5/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
